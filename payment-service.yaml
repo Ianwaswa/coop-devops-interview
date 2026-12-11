@@ -78,6 +78,7 @@ spec:
           configMap:
             name: payment-service-nginx
 ---
+
 apiVersion: v1
 kind: Service
 metadata:
